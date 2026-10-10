@@ -1,4 +1,4 @@
-**In line with recent changes to the Privacy and Electronic Communications Regulations and the introduction of the General Data Protection Regulations (GPDR) please be aware of the following related to the [IPscan Demo Server](https://www66.chappell-family.co.uk/):**
+**In line with recent changes to the Privacy and Electronic Communications Regulations and the introduction of the General Data Protection Regulations (GPDR) please be aware of the following related to the IPscan Demo Server. Access the server via the [IPscan Demo Server Landing Page](https://ipv6.chappell-family.com/ipv6tcptest/)**
 
 1. All IPscan Demo Server results are deleted shortly after your scan completes.
 1. The only IPscan Demo Server retained statistic is the total number of initiated scans.
