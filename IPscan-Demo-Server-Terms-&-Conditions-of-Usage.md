@@ -7,5 +7,5 @@ Please read, and ensure you can accept, these terms and conditions of usage befo
 
 **IMPORTANT: Please do NOT attempt to test machines that are hidden behind HTTP proxies, unless you are authorised to perform such a test on the proxy and intend that machine to be tested.**
 
-If you can agree to the above terms and conditions then please click on the following link to proceed to the [IPscan Demo Server](https://ipv6.chappell-family.com/ipv6tcptest/).
+If you can agree to the above terms and conditions then please click on the following link to proceed to the [IPscan Demo Server Landing Page](https://ipv6.chappell-family.com/ipv6tcptest/).
 
