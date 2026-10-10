@@ -24,7 +24,7 @@ Please do NOT attempt to test hosts which are located behind HTTP proxies. Such 
 
 ## The Test
 
-IPscan allows a user to choose whether to include a commonly-used set of [TCP Ports](https://wiki.chappell-family.com/wiki/index.php?title=IPv6_Ports) in the scan, as well as the ability to specify up to 4 custom TCP ports. The custom ports facility is intended to cover deployments where you run services on non IANA-assigned ports, or just run less-common services. If you would like to see the list of commonly-used ports expanded, or just changed, then please contact me.
+IPscan allows a user to choose whether to include a commonly-used set of [TCP Ports](https://github.com/timsgit/ipscan/wiki/TCP-Ports) in the scan, as well as the ability to specify up to 4 custom TCP ports. The custom ports facility is intended to cover deployments where you run services on non IANA-assigned ports, or just run less-common services. If you would like to see the list of commonly-used ports expanded, or just changed, then please contact me.
 
 The test begins by sending an ICMPv6 ECHO-REQUEST (an IPv6 ping) towards the host under test (HUT). The tester checks for related ICMPv6 responses from either the HUT or other hosts (e.g. routers and/or firewall devices protecting the HUT). If a response is detected from an host other than the HUT then the IPv6 address of this third-party (mid-point) device is reported.
 
