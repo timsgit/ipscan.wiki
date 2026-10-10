@@ -2,7 +2,7 @@ IPscan offers much of the functionality you might hope to find in an IPv6 versio
 
 ## Introduction
 
-An online version of this service is available from this link: https://ipv6.chappell-family.com/ipv6tcptest/ for your testing.
+An online version of this service is available here: https://ipv6.chappell-family.com/ipv6tcptest/ for your testing.
 
 ## How does it work?
 
