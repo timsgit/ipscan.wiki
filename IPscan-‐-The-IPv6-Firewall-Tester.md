@@ -8,6 +8,8 @@ An online version of this service is available from this link: https://ipv6.chap
 
 Current web-browsers request IPv6 DNS lookups in preference to IPv4 if they are running on a host with IPv6 enabled. The domain linked above has DNS entries for both IPv4 and IPv6 addresses. This makes it possible for IPv4-only hosts, which make up most of the current web traffic, including search engines, to use the same URL. Browsers running on IPv4-only hosts will not request an IPv6 address and will therefore access the website entirely using IPv4. The landing page, linked below, attempts to determine whether your machine has a valid globally routable IPv6 address (2000::/3) and whether it is behind an HTTP proxy, by looking for well known HTTP header variables which indicate that this may be the case. Only if the hosts' IP address is determined to be globally-routable unicast IPv6 and there are no tell-tale HTTP proxy variables will the landing page offer links to initiate the scan. 
 
+## IPscan Versions
+
 The IPscan tester is made available in two basic versions - one for browsers supporting javascript and the other suitable for text-only browsers/utilities, such as Lynx, w3m, ELinks and cURL. The lightweight text-only browser version can be used on hosts which do not sport their own GUI environment (e.g. servers and embedded devices like routers), and is also suitable for [ScanAutomation](https://wiki.chappell-family.com/wiki/index.php?title=ScanAutomation).
 
 The original javascript browser version supports ongoing updates of the test status, whereas the text-only version only produces a results page once all the selected ports have been tested. 
