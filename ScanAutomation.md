@@ -27,7 +27,7 @@ If you include the default ports (includeexisting=1) then the scan will take app
 
 ## Windows Users - please READ
 
-If you're intending to test a windows PC, then you need to be careful which pre-compiled version of wget you have installed. Some of the available versions do not include IPv6 support. Other good solutions for PC users can be found within the [Cygwin](http://www.cygwin.com/) tool or Window's WSL.
+If you're intending to test a windows PC, then you need to be careful which pre-compiled version of wget you have installed. Some of the available versions do not include IPv6 support. Other good solutions for PC users can be found within the [Cygwin](http://www.cygwin.com/) tool or Windows' WSL.
 
 ## Example Scans
 
