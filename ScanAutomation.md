@@ -17,7 +17,7 @@ It is possible to request automatic scans using wget, curl or scripting language
 1. use a text-browser compatible cgi target (ipscantxt.cgi or ipscanfasttxt.cgi)
 1. include an includeexisting query term, setting it to either 1 (to include the default ports listed in [TCP Ports](https://github.com/timsgit/ipscan/wiki/TCP-Ports)) or -1 (to exclude the default ports)
 1. include all 4 customport terms (numbered 0 to 3), setting them equal to nothing if they are unused
-1. include the termsaccepted term, setting it to 1 to indicate your acceptance of the terms and conditions (as linked at the bottom of this page)
+1. include the termsaccepted term, setting it to 1 to indicate your acceptance of the terms and conditions [TermsOfUse](https://wiki.chappell-family.com/wiki/index.php?title=Timswiki:About)
 1. ensure that there are no spaces in the query string, particularly if using cut'n'paste
 1. wrap the resulting URL in quotes to ensure that the ampersand characters are not mis-interpreted
 
