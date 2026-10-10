@@ -11,7 +11,7 @@ To prevent your NTP daemon being used in DDoS attacks it is necessary to disable
 
 See [CVE-2013-5211](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-5211) for further details.
 
-## UDP 161[1][2][3]
+## UDP 161 [][1][2]
 
 IPscan performs three SNMP queries. SNMP supports a variety of versions and authentication methods and since IPscan cannot know the credentials to use to test your system it defaults to using commonly-used, and therefore _**insecure**_, community strings.
 
@@ -20,3 +20,12 @@ Port/Special Case | SNMP version | Test performed, credentials used
 UDP/161 | v1 | GET with 'public' community string
 UDP/161[1] | v2c | GET with 'private' community string
 UDP/161[2] | v3 | EngineID Discovery, credentials not required
+
+## UDP 11211 [][1]
+
+IPscan performs two Memcache query types. 
+
+Port/Special Case | Memcache version
+-- | -- 
+UDP/11211 | Memcache ASCII version
+UDP/11211[1] | Memcache Binary version
