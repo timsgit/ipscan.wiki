@@ -4,7 +4,7 @@ IPscan offers much of the functionality you might hope to find in an IPv6 versio
 
 ## Introduction
 
-An online version of this service is available here: https://ipv6.chappell-family.com/ipv6tcptest/ for your testing.
+An online demo of this service is accessible via the [IPscan Demo Server Landing Page](https://ipv6.chappell-family.com/ipv6tcptest/).
 
 ## How does it work?
 
@@ -36,5 +36,3 @@ The tester will indicate the status of the tested UDP and TCP ports as either OP
 
 IMPORTANT: this scanner will direct IPv6 TCP, UDP and ICMPv6 traffic towards the IP address that the webserver determines the request originates from. Please do NOT attempt to test machines that are operating behind transparent HTTP proxies, unless you also administer the proxy and specifically intend that machine to be tested.
 
-
-If you wish to test your host then please point your browser towards [IPscan.](https://ipv6.chappell-family.com/ipv6tcptest/)
