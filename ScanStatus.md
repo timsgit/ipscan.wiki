@@ -1,7 +1,7 @@
 ## Reported Status for the IPscan IPv6 Port Scanner &amp; Firewall Tester
 
 ### INDIRECT responses: 
-A response may be marked **INDIRECT** when the response comes from an IPv6 device in the path rather than the specific host under test (HUT), for example a router or firewall that the exchange passes through. The responding IPv6 address is recorded and displayed. An **INDIRECT** indication modifies the underlying result; it is not itself a separate port status. For example, an indirectly generated administrative-prohibition response may be reported as **INDIRECT-ADMPHBTD**.
+A response may be marked **INDIRECT** when the response comes from an IPv6 device in the network path, rather than the specific host under test (HUT). Common examples of such mid-point devices, also known as relay or transit devices, are routers or firewalls. The responding IPv6 address is recorded and displayed. An **INDIRECT** indication modifies the underlying result; it is not itself a separate port status. For example, an indirectly generated administrative-prohibition response may be reported as **INDIRECT-ADMPHBTD**.
 
 
 ### TCP Port Status
