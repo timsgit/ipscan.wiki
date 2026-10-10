@@ -3,7 +3,7 @@ This section provides an overview of automated IPv6 firewall testing using IPsca
 
 ## Acceptance of the Terms of Use
 
-Please ensure that you accept the [TermsOfUse](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Terms-&-Conditions-of-Usage) and are _authorised_ to perform IPv6 port scans against the machine that you wish to test _**BEFORE**_ attempting any of the steps outlined below. Please also ensure that you are not accessing the IPscan Demo Server using an HTTP proxy. If in doubt then a web proxy can be disabled by following the command-line examples shown below.
+Please ensure that you accept the [Terms & Conditions](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Terms-&-Conditions-of-Usage) and are _authorised_ to perform IPv6 port scans against the machine that you wish to test _**BEFORE**_ attempting any of the steps outlined below. Please also ensure that you are not accessing the IPscan Demo Server using an HTTP proxy. If in doubt then a web proxy can be disabled by following the command-line examples shown below.
 
 
 The IPscan Demo Service publishes a [PrivacyPolicy](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Privacy-Policy). Use of the service implies your consent to the storage of data outlined in the policy.
@@ -17,7 +17,7 @@ It is possible to request automatic scans using wget, curl or scripting language
 1. use a text-browser compatible cgi target (ipscantxt.cgi or ipscanfasttxt.cgi)
 1. include an includeexisting query term, setting it to either 1 (to include the default ports listed in [TCP Ports](https://github.com/timsgit/ipscan/wiki/TCP-Ports)) or -1 (to exclude the default TCP ports)
 1. include all 4 customport terms (numbered 0 to 3), setting them equal to nothing if they are unused
-1. include the termsaccepted term, setting it to 1 to indicate your acceptance of the terms and conditions [TermsOfUse](https://wiki.chappell-family.com/wiki/index.php?title=Timswiki:About)
+1. include the termsaccepted term, setting it to 1 to indicate your acceptance of the [Terms & Conditions](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Terms-&-Conditions-of-Usage)
 1. ensure that there are no spaces in the query string, particularly if using cut'n'paste
 1. wrap the resulting URL in quotes to ensure that the ampersand characters are not mis-interpreted
 
