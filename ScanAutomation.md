@@ -38,7 +38,8 @@ Now for some concrete examples:
 
     wget --no-proxy --output-document=ipv6.html "https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi?includeexisting=1&customport0=&customport1=&customport2=&customport3=&termsaccepted=1"
 
-  
+ Result:
+ 
     --2012-01-28 14:28:03--  https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi?includeexisting=1&customport0=&customport1=&customport2=&customport3=&termsaccepted=1
     Resolving www66.chappell-family.co.uk... 2001:470:971f:99::6
     Connecting to www66.chappell-family.co.uk|2001:470:971f:99::6|:443... connected.
@@ -54,6 +55,8 @@ Now for some concrete examples:
 
     wget --no-proxy --output-document=ipv6.html "https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi?includeexisting=-1&customport0=8080&customport1=&customport2=&customport3=&termsaccepted=1"
 
+Result:
+
     --2012-01-28 14:37:21--  https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi?includeexisting=-1&customport0=8080&customport1=&customport2=&customport3=&termsaccepted=1
     Resolving www66.chappell-family.co.uk... 2001:470:971f:99::6
     Connecting to www66.chappell-family.co.uk|2001:470:971f:99::6|:443... connected.
@@ -68,6 +71,8 @@ Now for some concrete examples:
 ### Testing the UDP ports, the default TCP ports list and 3 custom TCP ports
 
     wget --no-proxy --output-document=ipv6.html "https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi?includeexisting=1&customport0=8080&customport1=33452&customport2=65535&customport3=&termsaccepted=1"
+
+Result:
 
     --2012-01-28 14:39:53--  https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi?includeexisting=1&customport0=8080&customport1=33452&customport2=65535&customport3=&termsaccepted=1
     Resolving www66.chappell-family.co.uk... 2001:470:971f:99::6
@@ -90,7 +95,7 @@ or
 
     curl -sS "https://www66.chappell-family.co.uk/cgi-bin6/ipscanfasttxt.cgi?includeexisting=1&customport0=&customport1=&customport2=&customport3=&termsaccepted=1" | awk -F'[<> ]' 'BEGIN{printf("\nPORT\tSTATE\n")};{for(i=4;i<=NF;i++){if (index($i,"OPEN")>0 && $(i-1)=="=" && $(i-3)=="Port") {printf("%s\t%s\n",$(i-2),$i)}}};'
 
-Results:
+Result:
 
     PORT    STATE
     53      UDPOPEN
@@ -103,7 +108,7 @@ or, to report all non-STEALTH responses:
 
     curl -sS "https://www66.chappell-family.co.uk/cgi-bin6/ipscanfasttxt.cgi?includeexisting=1&customport0=&customport1=&customport2=&customport3=&termsaccepted=1" | awk -F'[<> ]' 'BEGIN{printf("\nPORT\tSTATE\n")};{for(i=4;i<=NF;i++){if (index($i,"STEALTH")==0 && $(i-1)=="=" && $(i-3)=="Port") {printf("%s\t%s\n",$(i-2),$i)}}};'
 
-Results:
+Result:
 
     PORT    STATE
     53      UDPOPEN
@@ -129,7 +134,11 @@ Ubiquity Edgerouters include curl and consequently it is possible to initiate a 
 
     sudo /usr/bin/curl -G 'https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi' --data-urlencode 'includeexisting=1' --data-urlencode 'customport0=' --data-urlencode 'customport1=' --data-urlencode 'customport2=' --data-urlencode 'customport3=' --data-urlencode 'termsaccepted=1' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8' -H 'Accept-Language: en-US,en;q=0.5' --compressed -H 'Connection: keep-alive' 2>&1 >/tmp/ipv6.html
 
+Then: (to transfer the result to another machine for viewing)
+
     sudo scp /tmp/ipv6.html <user>@<host>:
+
+Then: (to delete the file)
 
     sudo rm -f /tmp/ipv6.html
 
@@ -137,6 +146,9 @@ Ubiquity Edgerouters include curl and consequently it is possible to initiate a 
 Exchange <user> and <host> for an applicable account and machine name to transfer the results file to.
 
     sudo /usr/bin/curl -G 'https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi' --data-urlencode 'includeexisting=1' --data-urlencode 'customport0=' --data-urlencode 'customport1=' --data-urlencode 'customport2=' --data-urlencode 'customport3=' --data-urlencode 'termsaccepted=1' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8' -H 'Accept-Language: en-US,en;q=0.5' --compressed -H 'Connection: keep-alive' 2>&1 >/tmp/ipv6.html
+
+Result:
+
     % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                    Dload  Upload   Total   Spent    Left  Speed
     100  2844  100  2844    0     0     30      0  0:01:34  0:01:33  0:00:01   627
