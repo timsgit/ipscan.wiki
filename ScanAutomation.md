@@ -3,7 +3,7 @@ This section provides an overview of automated IPv6 firewall testing using IPsca
 
 ## Acceptance of the Terms of Use
 
-Please ensure that you accept the [TermsOfUse](https://wiki.chappell-family.com/wiki/index.php?title=Timswiki:About) and are _authorised_ to perform IPv6 port scans against the machine that you wish to test BEFORE attempting any of the steps outlined below. Please also ensure that you are not accessing web pages using an HTTP proxy. If in doubt then a web proxy can be disabled by following the command-line examples shown below.
+Please ensure that you accept the [TermsOfUse](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Terms-&-Conditions-of-Usage) and are _authorised_ to perform IPv6 port scans against the machine that you wish to test _**BEFORE**_ attempting any of the steps outlined below. Please also ensure that you are not accessing the IPscan Demo Server using an HTTP proxy. If in doubt then a web proxy can be disabled by following the command-line examples shown below.
 
 
 The IPscan Demo Service publishes a [PrivacyPolicy](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Privacy-Policy). Use of the service implies your consent to the storage of data outlined in the policy.
