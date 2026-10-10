@@ -32,7 +32,7 @@ The test then scans a fixed set of commonly-used [UDP Ports](https://github.com/
 
 The test finishes by scanning the user-selected IPv6 TCP ports. The IPv6 TCP port test sets the socket Tx/Rx timeouts to be 1 second - consequently the results can take up to 1s per tested port - although, as with the UDP ports, this depends heavily upon the filtering your system employs.
 
-The tester will indicate the status of the tested UDP and TCP ports as either OPEN, STEALTHed or one of a series of other states depending on the positive or negative feedback received from your machine. Note that if you run the test using an interactive gui-based browser then hovering over specific port numbers produces a pop-up describing the service run on that specific port. For a more detailed explanation of the reported states, please read [ScanStatus](https://wiki.chappell-family.com/wiki/index.php?title=ScanStatus).
+The tester will indicate the status of the tested UDP and TCP ports as either OPEN, STEALTHed or one of a series of other states depending on the positive or negative feedback received from your machine. Note that if you run the test using an interactive gui-based browser then hovering over specific port numbers produces a pop-up describing the service run on that specific port. For a more detailed explanation of the reported states, please read [ScanStatus](https://github.com/timsgit/ipscan/wiki/ScanStatus).
 
 IMPORTANT: this scanner will direct IPv6 TCP, UDP and ICMPv6 traffic towards the IP address that the webserver determines the request originates from. Please do NOT attempt to test machines that are operating behind transparent HTTP proxies, unless you also administer the proxy and specifically intend that machine to be tested.
 
