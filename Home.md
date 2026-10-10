@@ -12,7 +12,7 @@ Current web-browsers request IPv6 DNS lookups in preference to IPv4 if they are 
 
 ## IPscan Versions
 
-The IPscan tester is made available in two basic versions - one for browsers supporting javascript and the other suitable for text-only browsers/utilities, such as Lynx, w3m, ELinks and cURL. The lightweight text-only browser version can be used on hosts which do not sport their own GUI environment (e.g. servers and embedded devices like routers), and is also suitable for [ScanAutomation](https://wiki.chappell-family.com/wiki/index.php?title=ScanAutomation).
+The IPscan tester is made available in two basic versions - one for browsers supporting javascript and the other suitable for text-only browsers/utilities, such as Lynx, w3m, ELinks and cURL. The lightweight text-only browser version can be used on hosts which do not sport their own GUI environment (e.g. servers and embedded devices like routers), and is also suitable for [ScanAutomation](https://github.com/timsgit/ipscan/wiki/ScanAutomation).
 
 The original javascript browser version supports ongoing updates of the test status, whereas the text-only version only produces a results page once all the selected ports have been tested. 
 
