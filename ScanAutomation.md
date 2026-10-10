@@ -1,19 +1,19 @@
 This section provides an overview of automated IPv6 firewall testing using IPscan, wget, curl or Python.
 
 
-## Terms of Use
+## Acceptance of the Terms of Use
 
-Please ensure that you accept the [TermsOfUse](https://wiki.chappell-family.com/wiki/index.php?title=Timswiki:About) and are authorised to perform IPv6 port scans against the machine that you wish to test BEFORE attempting any of the steps outlined below. Please also ensure that you are not accessing web pages using an HTTP proxy. If in doubt then a web proxy can be disabled by following the command-line examples shown below.
+Please ensure that you accept the [TermsOfUse](https://wiki.chappell-family.com/wiki/index.php?title=Timswiki:About) and are _authorised_ to perform IPv6 port scans against the machine that you wish to test BEFORE attempting any of the steps outlined below. Please also ensure that you are not accessing web pages using an HTTP proxy. If in doubt then a web proxy can be disabled by following the command-line examples shown below.
 
 
-This website publishes a [PrivacyPolicy](https://wiki.chappell-family.com/wiki/index.php?title=Timswiki:Privacy_policy). Continued use of this website implies your consent to the storage of data outlined in the policy.
+The IPscan Demo Service publishes a [PrivacyPolicy](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Privacy-Policy). Use of the service implies your consent to the storage of data outlined in the policy.
 
 
 ## Rules for Forming the URL
 
 It is possible to request automatic scans using wget, curl or scripting language, but the URLs must be constructed as shown below. In each case you MUST:
 
-1. target the IPscan IPv6 host and IPv6 cgi-bin directory (www66.chappell-family.co.uk/cgi-bin6/)
+1. target the IPscan IPv6 host and IPv6 cgi-bin directory (https://www66.chappell-family.co.uk/cgi-bin6/)
 1. use a text-browser compatible cgi target (ipscantxt.cgi or ipscanfasttxt.cgi)
 1. include an includeexisting query term, setting it to either 1 (to include the default ports listed in [TCP Ports](https://github.com/timsgit/ipscan/wiki/TCP-Ports)) or -1 (to exclude the default ports)
 1. include all 4 customport terms (numbered 0 to 3), setting them equal to nothing if they are unused
