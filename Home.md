@@ -8,11 +8,11 @@ An online demo of this service is accessible via the [IPscan Demo Server Landing
 
 ## How does it work?
 
-Current web-browsers request IPv6 DNS lookups in preference to IPv4 if they are running on a host with IPv6 enabled. The domain linked above has DNS entries for both IPv4 and IPv6 addresses. This makes it possible for IPv4-only hosts, which make up most of the current web traffic, including search engines, to use the same URL. Browsers running on IPv4-only hosts will not request an IPv6 address and will therefore access the website entirely using IPv4. The landing page, linked below, attempts to determine whether your machine has a valid globally routable IPv6 address (2000::/3) and whether it is behind an HTTP proxy, by looking for well known HTTP header variables which indicate that this may be the case. 
+Current web-browsers request IPv6 DNS lookups in preference to IPv4 if they are running on a host with IPv6 enabled. The domain linked above has DNS entries for both IPv4 and IPv6 addresses. This makes it possible for IPv4-only hosts, which make up most of the current web traffic, including search engines, to use the same URL. Browsers running on IPv4-only hosts will not request an IPv6 address and will therefore access the website entirely using IPv4. The landing page, linked below, attempts to determine whether your machine has a valid globally routable IPv6 address (2000::/3) and whether it is behind an HTTP proxy, by looking for well-known HTTP header variables which indicate that this may be the case. 
 
-Only if the hosts' IP address is determined to be globally-routable unicast IPv6 and there are no tell-tale HTTP proxy variables will the landing page offer links to initiate the scan, as shown below: 
+Only if the hosts' IP address is determined to be globally-routable unicast IPv6, and there are no tell-tale HTTP proxy variables, will the landing page offer links to initiate the scan. Example links are shown below: 
 
-![IPscan Demo Server Landing Page visited by an IPv6 Host](https://github.com/timsgit/ipscan/wiki/images/ipv6_good.png)
+<img src="https://github.com/timsgit/ipscan/wiki/images/ipv6_good.png" alt="IPscan Demo Server Landing Page visited by an IPv6 Host" width="400"/>
 
 ## IPscan Versions
 
@@ -32,7 +32,7 @@ IPscan allows a user to choose whether to include a commonly-used set of [TCP Po
 
 An example of the dialogue page is shown below:
 
-![IPscan initiation page](https://github.com/timsgit/ipscan/wiki/images/www66_kickoff.png)
+<img src="https://github.com/timsgit/ipscan/wiki/images/www66_kickoff.png" alt="IPscan initiation page" width="400"/>
 
 The test begins by sending an ICMPv6 ECHO-REQUEST (an IPv6 ping) towards the host under test (HUT). The tester checks for related ICMPv6 responses from either the HUT or other hosts (e.g. routers and/or firewall devices protecting the HUT). If a response is detected from an host other than the HUT then the IPv6 address of this third-party (mid-point) device is reported.
 
@@ -42,11 +42,11 @@ The test finishes by scanning the user-selected IPv6 TCP ports. The IPv6 TCP por
 
 An example IPscan results page is shown below:
 
-![Example IPscan results](https://github.com/timsgit/ipscan/wiki/images/www66_done.png)
+<img src="https://github.com/timsgit/ipscan/wiki/images/www66_done.png" alt="Example IPscan results" width="400"/>
 
 The tester will indicate the status of the tested UDP and TCP ports as either OPEN, STEALTHed or one of a series of other states depending on the positive or negative feedback received from your machine. Note that if you run the test using an interactive gui-based browser then hovering over specific port numbers produces a pop-up describing the service run on that specific port. For a more detailed explanation of the reported states, please read [ScanStatus](https://github.com/timsgit/ipscan/wiki/ScanStatus). An example of the Scan Status key is shown below:
 
-![IPscan results key](https://github.com/timsgit/ipscan/wiki/images/www66_done_key.png)
+<img src="https://github.com/timsgit/ipscan/wiki/images/www66_done_key.png" alt="IPscan results key" width="400"/>
 
 **IMPORTANT: this scanner will direct IPv6 TCP, UDP and ICMPv6 traffic towards the IP address that the webserver determines the request originates from. Please do NOT attempt to test machines that are operating behind transparent HTTP proxies, unless you also administer the proxy and specifically intend that machine to be tested.**
 
