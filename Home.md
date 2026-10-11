@@ -16,15 +16,22 @@ Only if the hosts' IP address is determined to be globally-routable unicast IPv6
 
 ## IPscan Versions
 
-Assuming your host machine accesses the IPscan Demo Server Landing Page using an IPv6 address, then you will need to select which of the four IPscan tester versions you wish to run. The IPscan tester is made available in two basic versions - one for browsers supporting Javascript and the other suitable for text-only browsers and utilities, such as Lynx, w3m, ELinks and cURL. The lightweight text-only browser version can be used on hosts which do not sport their own GUI environment (e.g. servers and embedded devices like routers), and it is also suitable for [Scan Automation](https://github.com/timsgit/ipscan/wiki/ScanAutomation).
+Assuming your host machine accesses the IPscan Demo Server Landing Page using an IPv6 address, then you will need to select which of the four IPscan tester versions you wish to run. 
+
+The IPscan tester is made available in two distinct versions:
+ 
+1. for text-only browsers and command-line utilities, such as Lynx, w3m, ELinks, wget and cURL. 
+1. for browsers that support Javascript
+
+The lightweight, text-only browser version is designed to be used on hosts which do not sport their own GUI environment (e.g. servers and embedded devices like routers), and it is also suitable for [Scan Automation](https://github.com/timsgit/ipscan/wiki/ScanAutomation) purposes.
 
 The Javascript browser version supports ongoing updates of the test status, whereas the text-only version only produces a results page once all the selected ports have been tested. 
 
-Additionally, fast and standard versions of both of these tester types are provided. The fast versions test multiple TCP or UDP ports in parallel, whereas the standard versions test only 1 port at a time, at a default rate of 1 port per second. 
+Additionally, fast and standard variants of both of these tester versions are provided. The fast variants tests multiple TCP or UDP ports in parallel, whereas the standard variant tests only 1 port at a time, at a default rate of 1 port per second. 
 
-Some operating systems and firewall devices apply rate-limiting to their generation, or transport, of ICMPv6 responses on the basis that this behaviour is indicative of a port-scan being performed. Such rate-limiting might cause a port which would normally generate an ICMPv6 response (e.g. PHBTD) to send no response at all, or the response to be dropped by a mid-point firewall. Either of these circumstances could cause IPscan to report the port as STEALTHed, since it will receive no response. If you are testing a host or firewall which implements such rate-limiting then you are advised to use the standard, slower versions of IPscan which should not trigger the rate-limiting behaviour. If you're unsure which version is appropriate for you, then try both and compare the results. Some Linux distributions and some ISP firewalls are known to implement such rate-limiting.
+Some operating systems and firewall devices apply rate-limiting to their generation, or transport, of ICMP responses, on the basis that this behaviour is indicative of a port scan being performed. Such rate-limiting might cause a port which would normally generate an ICMP response (e.g. PHBTD) to send no response at all, or cause the response to be dropped by a mid-point firewall. Either of these circumstances could cause IPscan, or any other port scanner, to inaccurately report the port as STEALTHed, since no response will be received. If you are testing a host or firewall which implements such rate-limiting then you are advised to use the standard, slower versions of IPscan, which should not trigger the rate-limiting behaviour. If you're unsure which version is appropriate for you, then try both fast and standard variants, and compare the results. Some Linux distributions and some ISP firewalls are known to implement such rate-limiting.
 
-Please do NOT attempt to test hosts which are located behind HTTP proxies. Such proxies are very common in both corporate environments and on commercially-operated free wifi networks. The landing page for IPscan attempts to detect the common headers which such proxies insert, but it cannot detect truly transparent proxies. 
+**Please do NOT attempt to test hosts which are located behind HTTP proxies. Such proxies are very common in both corporate environments and on commercially-operated free wifi networks. The landing page for IPscan attempts to detect the common headers which such proxies insert, but it cannot detect truly transparent proxies.** 
 
 ## The Test
 
