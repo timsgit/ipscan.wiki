@@ -8,7 +8,7 @@ An online demo of this service is accessible via the [IPscan Demo Server Landing
 
 ## How does it work?
 
-Current web-browsers prioritise IPv6 AAAA-record responses over IPv4 A-records, if they are running on a host with IPv6 enabled. The domain linked above has DNS entries for both IPv4 and IPv6 addresses. This makes it possible for IPv4-only hosts, which make up approximately 50% of the current web traffic, to use the same URL. Browsers running on IPv4-only hosts will not request an IPv6 address and will therefore access the website entirely using IPv4. 
+Current web-browsers prioritise IPv6 AAAA-record responses over IPv4 A-records, if they are running on a host with IPv6 enabled. The domain linked above has DNS entries for both IPv4 and IPv6 addresses. This makes it possible for IPv4-only hosts, which make up approximately 50% of the current web traffic, to use the same URL. 
 
 The landing page attempts to determine whether your machine has a valid globally routable IPv6 address (2000::/3) and whether it is behind an HTTP proxy, by looking for well-known HTTP header variables which indicate that this may be the case. 
 
