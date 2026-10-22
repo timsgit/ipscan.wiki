@@ -57,5 +57,7 @@ The tester will indicate the status of the tested UDP and TCP ports as either OP
 
 <img src="https://github.com/timsgit/ipscan/wiki/images/www66_done_key.png" alt="IPscan results key" width="400"/>
 
-**IMPORTANT: this scanner will direct IPv6 TCP, UDP and ICMPv6 traffic towards the IP address that the webserver determines the request originates from. Please do NOT attempt to test machines that are operating behind transparent HTTP proxies, unless you also administer the proxy and specifically intend that machine to be tested.**
+**NOTE1:** reported results reflect responses observed from outside the tested network. They do NOT constitute a comprehensive security audit or guarantee that a host is secure.
+
+**NOTE2:** this scanner will direct IPv6 TCP, UDP and ICMPv6 traffic towards the IP address that the webserver determines the request originates from. Please do NOT attempt to test machines that are operating behind transparent HTTP proxies, unless you also administer the proxy and specifically intend that machine to be tested.
 
