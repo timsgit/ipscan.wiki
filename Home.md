@@ -14,7 +14,7 @@ The landing page attempts to determine whether your machine has a valid globally
 
 Only if the hosts' IP address is determined to be globally-routable unicast IPv6, and there are no tell-tale HTTP proxy variables, will the landing page offer links to initiate the scan. Example links are shown below: 
 
-<img src="https://github.com/timsgit/ipscan/wiki/images/ipv6_good.png" alt="IPscan Demo Server Landing Page visited by an IPv6 Host" width="400"/>
+<img src="https://github.com/timsgit/ipscan/wiki/images/ipv6_good2.png" alt="IPscan Demo Server Landing Page visited by an IPv6 Host" width="400"/>
 
 ## IPscan Versions
 
