@@ -22,12 +22,12 @@ Assuming your host machine accesses the IPscan Demo Server Landing Page using an
 
 The IPscan tester is made available in two distinct versions:
  
-1. for text-only browsers and command-line utilities, such as Lynx, w3m, ELinks, wget and cURL. 
 1. for browsers that support Javascript
-
-The lightweight, text-only browser version is designed to be used on hosts which do not sport their own GUI environment (e.g. servers and embedded devices like routers), and it is also suitable for [Scan Automation](https://github.com/timsgit/ipscan/wiki/ScanAutomation) purposes.
+1. for text-only browsers and command-line utilities, such as Lynx, w3m, ELinks, wget and cURL. 
 
 The Javascript browser version supports ongoing updates of the test status, whereas the text-only version only produces a results page once all the selected ports have been tested. 
+
+The lightweight, text-only browser version is designed to be used on hosts which do not sport their own GUI environment (e.g. servers and embedded devices like routers), and it is also suitable for [Scan Automation](https://github.com/timsgit/ipscan/wiki/ScanAutomation) purposes.
 
 Additionally, fast and standard variants of both of these tester versions are provided. The fast variants test multiple TCP or UDP ports in parallel, whereas the standard variants test only 1 port at a time, at a default rate of 1 port per second. 
 
