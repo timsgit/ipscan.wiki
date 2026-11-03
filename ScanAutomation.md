@@ -11,7 +11,7 @@ The IPscan Demo Service publishes a [PrivacyPolicy](https://github.com/timsgit/i
 
 ## Rules for Forming the URL
 
-It is possible to request automatic scans using wget, curl or scripting language, but the URLs must be constructed as shown below. In each case you MUST:
+It is possible to request automatic scans using wget, curl, or a scripting language, but the URLs must be constructed as shown below. In each case you MUST:
 
 1. target the IPscan IPv6 host and IPv6 cgi-bin directory (https://www66.chappell-family.co.uk/cgi-bin6/)
 1. use a text-browser compatible cgi target (ipscantxt.cgi or ipscanfasttxt.cgi)
@@ -19,11 +19,11 @@ It is possible to request automatic scans using wget, curl or scripting language
 1. include all 4 customport terms (numbered 0 to 3), setting them equal to nothing if they are unused
 1. include the termsaccepted term, setting it to 1 to indicate your acceptance of the [Terms & Conditions](https://github.com/timsgit/ipscan/wiki/IPscan-Demo-Server-Terms-&-Conditions-of-Usage)
 1. ensure that there are no spaces in the query string, particularly if using cut'n'paste
-1. wrap the resulting URL in quotes to ensure that the ampersand characters are not mis-interpreted
+1. wrap the resulting URL in quotes to ensure that the ampersand (&) characters are not mis-interpreted
 
 Failure to follow **all** of the above rules will result in a failure to scan your host. I'd also suggest that you specify a desired output document in the wget or curl command-line - otherwise the filename will be based on the called URL and so will be somewhat convoluted!
 
-If you include the default ports (includeexisting=1) then the scan will take approximately 30-150 seconds to complete - so please be patient!
+If you include the default ports (includeexisting=1) and run the standard variant of the scanner, which tests 1 port at a time, then please allow up to 150 seconds for the scan to complete! Scans using the fast variant of the scanner typically take around 30 seconds to complete.
 
 ## Windows Users - please READ
 
