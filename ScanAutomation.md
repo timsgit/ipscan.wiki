@@ -126,9 +126,9 @@ Result:
     443     TCPOPEN
     3128    TCPOPEN
 
-### Testing on Ubiquity ERlite Routers
+### Testing on Ubiquity EdgeRouters
 
-Ubiquity Edgerouters include curl and consequently it is possible to initiate a portscan against the router itself. It may be possible to achieve something equivalent on other embedded devices that include curl or wget.
+Ubiquity EdgeRouters include curl and consequently it is possible to initiate a portscan against the router itself. It may be possible to achieve something equivalent on other embedded devices that include curl or wget.
 
 **On the router:**
 
@@ -143,7 +143,7 @@ Then: (to delete the file)
     sudo rm -f /tmp/ipv6.html
 
 
-Exchange <user> and <host> for an applicable account and machine name to transfer the results file to.
+Exchange &lt;user&gt; and &lt;host&gt; for an applicable account and machine name to transfer the results file to.
 
     sudo /usr/bin/curl -G 'https://www66.chappell-family.co.uk/cgi-bin6/ipscantxt.cgi' --data-urlencode 'includeexisting=1' --data-urlencode 'customport0=' --data-urlencode 'customport1=' --data-urlencode 'customport2=' --data-urlencode 'customport3=' --data-urlencode 'termsaccepted=1' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8' -H 'Accept-Language: en-US,en;q=0.5' --compressed -H 'Connection: keep-alive' 2>&1 >/tmp/ipv6.html
 
